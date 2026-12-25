@@ -22,9 +22,7 @@ A permissionless, non-censoring MEV-Boost relay. Open to every builder, with ope
 
 - Website: https://zeus.page
 - Updates: https://t.me/zeuspage
-- Direct messages: https://t.me/zeusbuilderxyz
-- X: https://x.com/zeusbuilderxyz
-- Builder: builders@zeusbuilder.xyz
-- Relay: contact@zeusrelay.xyz
+- Builder: builders@zeusbuilder.xyz · [Telegram group](https://t.me/zeusbuilder) · [Direct message](https://t.me/zeusbuilderxyz) · [X](https://x.com/zeusbuilderxyz)
+- Relay: contact@zeusrelay.xyz · [Telegram group](https://t.me/zeusrelay) · [Direct message](https://t.me/zeusrelayxyz) · [X](https://x.com/zeusrelayxyz)
 
 The [identity page](https://docs.zeusbuilder.xyz/identity) lists our official domains, accounts and onchain addresses. Anything not listed there is not Zeus.
