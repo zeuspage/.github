@@ -21,7 +21,6 @@ A permissionless, non-censoring MEV-Boost relay. Open to every builder, with ope
 ### Contact
 
 - General: contact@zeus.page · https://zeus.page
-- Updates: https://t.me/zeuspage
 - Builder: builders@zeusbuilder.xyz · [Telegram group](https://t.me/zeusbuilder) · [Direct message](https://t.me/zeusbuilderxyz) · [X](https://x.com/zeusbuilderxyz)
 - Relay: contact@zeusrelay.xyz · [Telegram group](https://t.me/zeusrelay) · [Direct message](https://t.me/zeusrelayxyz) · [X](https://x.com/zeusrelayxyz)
 
