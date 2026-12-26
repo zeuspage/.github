@@ -20,7 +20,7 @@ An open Ethereum relay. Live on mainnet and Hoodi. No filtering.
 
 ### Contact
 
-- General: contact@zeus.page · https://zeus.page
+- General: contact@zeus.page · https://zeus.page · [Discord](https://zeus.page/discord)
 - Builder: builders@zeusbuilder.xyz · [Telegram group](https://t.me/zeusbuilder) · [Direct message](https://t.me/zeusbuilderxyz) · [X](https://x.com/zeusbuilderxyz)
 - Relay: contact@zeusrelay.xyz · [Telegram group](https://t.me/zeusrelay) · [Direct message](https://t.me/zeusrelayxyz) · [X](https://x.com/zeusrelayxyz)
 
