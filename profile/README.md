@@ -1,6 +1,6 @@
 # Zeus
 
-Ethereum block infrastructure: a block builder on mainnet and an open MEV-Boost relay.
+Zeus builds Ethereum blocks and runs an open MEV-Boost relay.
 
 ### Zeus Builder
 
@@ -14,7 +14,7 @@ https://rpc.zeusbuilder.xyz
 
 ### Zeus Relay
 
-A permissionless, non-censoring MEV-Boost relay. Open to every builder, with open data. Live on mainnet and Hoodi.
+An open Ethereum relay. Live on mainnet and Hoodi. No filtering.
 
 [Website](https://zeusrelay.xyz) · [Docs](https://docs.zeusrelay.xyz) · [GitHub](https://github.com/zeusrelay)
 
